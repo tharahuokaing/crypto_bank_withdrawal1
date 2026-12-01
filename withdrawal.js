@@ -56,7 +56,7 @@
                 }
 
                 alert(`Successfully processed withdrawal of $${amount}! Transfer complete.`);
-                window.location.href = "https://tharahuokaing.github.io/bank2/";
+                window.location.href = "https://tharahuokaing.github.io/bank1/";
             });
         }
     });
